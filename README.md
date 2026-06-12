@@ -13,15 +13,14 @@ These days I lead product for the **Agents Ecosystem & Frontier**, helping devel
 
 ## What I care about
 
-- 🤖 **The frontier of agents.** I think the most interesting product questions of the next decade live here: how do we make AI reliable, useful, and genuinely delightful to build with?
-- 🧭 **Product clarity.** The hardest part of building isn't the code — it's deciding *what* to build and *why*. Good docs are a superpower.
-- 🛠️ **Learning in public.** I'm a PM getting hands-on with the tools my engineers use every day. This profile is part of that experiment.
+- 🤖 **The frontier of agents.**
+- 🧭 **Product clarity.**
+- 🛠️ **Learning in public.**
 
 ## What you'll find here
 
-A mix of things I'm tinkering with — starting with templates and resources for fellow PMs, and probably some half-finished experiments I got excited about at 11pm. Watch this space.
+A mix of things I'm tinkering with — starting with templates and resources for fellow PMs, and probably some half-finished experiments I got excited about over morning coffee. Watch this space.
 
 ## Let's connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/julia-wiesinger)
-- 📄 [The "Agents" whitepaper](https://www.kaggle.com/whitepaper-agents)
+Find me on [LinkedIn](https://www.linkedin.com/in/julia-wiesinger) — that's where I'm most active.
