@@ -2,7 +2,7 @@
 
 I'm a Product Manager at **Google**, where I work on **AI agents** — figuring out how to connect generative models to the messy, wonderful real world so they can actually *do* things, not just talk about them.
 
-These days I lead product for the **Agents Ecosystem & Frontier**, helping developers build agents with tools like the Agent Development Kit (ADK).
+These days I lead product for the **Agents Ecosystem & Frontier**, helping developers build agents with tools like Gemini, Antigravity and ADK.
 
 ## A bit about me…
 
