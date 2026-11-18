@@ -1,26 +1,28 @@
 # Hi, I'm Julia 👋
 
-I'm a Product Manager at **Google**, where I work on **AI agents** — figuring out how to connect generative models to the messy, wonderful real world so they can actually *do* things, not just talk about them.
+**Product Director @ Google**, working on the frontier of models and agents. Previously: post-training for [Gemini](https://deepmind.google/models/gemini) and Google's agentic developer ecosystem, including [ADK](https://github.com/google/adk-python), [Agents CLI](https://google.github.io/agents-cli/) and [Antigravity](https://antigravity.google).
 
-These days I lead product for the **Agents Ecosystem & Frontier**, helping developers build agents with tools like Gemini, Antigravity and ADK.
+Mom of two, adventure lover, and over-invested in my espresso setup ☕
 
-## A bit about me…
+## Background
 
-- 🧠 Been building **agentic workflows for over 7 years**.
-- 🚀 First PM to **productionize a generative model in Cloud AI**, and led **Tool-Use for Gemini**.
-- 📄 Author of the viral [Google "Agents" whitepaper](https://www.kaggle.com/whitepaper-agents) — and a **Forbes 30 Under 30 nominee**.
-- 🏔️ Adventure lover & mom 🙂
+- 🧠 **8 years building AI models and tooling at Google**: conversational AI, predictive ML, generative models, agentic developer tools
+- 🚀 First PM to productionize a generative model in Cloud AI; led **Tool Use for Gemini**
+- 📄 Co-author of Google's [**Agents whitepaper**](https://www.kaggle.com/whitepaper-agents)
+- 🎓 LSE alum · Forbes 30 Under 30 nominee
 
-## What I care about
+## Where I spend my time
 
-- 🤖 **The frontier of agents.**
-- 🧭 **Product clarity.**
-- 🛠️ **Learning in public.**
+- 🛠️ **Developer tools.** Taking agents to production for the enterprise.
+- 🧪 **Testing models and agents.** My own task suite, before I trust the benchmarks.
+- 🏡 **Building for me.** Small agents for work and family. Best way to find what's broken.
 
-## What you'll find here
+## Open questions
 
-A mix of things I'm tinkering with — starting with templates and resources for fellow PMs, and probably some half-finished experiments I got excited about over morning coffee. Watch this space.
+- How do agents become useful beyond the tech industry, at home and at work?
+- What do good evals and observability look like?
+- How does work change when some of your coworkers are agents?
 
-## Let's connect
+## Say hi
 
-Find me on [LinkedIn](https://www.linkedin.com/in/julia-wiesinger) — that's where I'm most active.
+[LinkedIn](https://www.linkedin.com/in/julia-wiesinger) is where I'm most active.
