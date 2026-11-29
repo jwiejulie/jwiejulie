@@ -6,9 +6,9 @@ Mom of two, adventure lover, and over-invested in my espresso setup ☕
 
 ## Background
 
-- 🧠 **8 years building AI models and tooling at Google**: conversational AI, predictive ML, generative models, agentic developer tools
-- 🚀 First PM to productionize a generative model in Cloud AI; led **Tool Use for Gemini**
-- 📄 Co-author of Google's [**Agents whitepaper**](https://www.kaggle.com/whitepaper-agents)
+- 🧠 8 years building AI models and tooling at Google: conversational AI, predictive ML, generative models, agentic developer tools
+- 🚀 First PM to productionize a generative model in Cloud AI; led Tool Use for Gemini
+- 📄 Co-author of Google's [Agents whitepaper](https://www.kaggle.com/whitepaper-agents)
 - 🎓 LSE alum · Forbes 30 Under 30 nominee
 
 ## Where I spend my time
@@ -19,9 +19,10 @@ Mom of two, adventure lover, and over-invested in my espresso setup ☕
 
 ## Open questions
 
-- How do agents become useful beyond the tech industry, at home and at work?
-- What do good evals and observability look like?
+People are handing agents real work faster than they're writing down what the work is, what "done" means, and who gets to decide.
+
 - How does work change when some of your coworkers are agents?
+- How do you know an agent actually finished the job? What do evals and observability need to look like?
 - Of everything an agent marks "done", what would you put your name on?
 
 ## Say hi
