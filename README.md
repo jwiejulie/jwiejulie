@@ -22,6 +22,7 @@ Mom of two, adventure lover, and over-invested in my espresso setup ☕
 - How do agents become useful beyond the tech industry, at home and at work?
 - What do good evals and observability look like?
 - How does work change when some of your coworkers are agents?
+- Of everything an agent marks "done", what would you put your name on?
 
 ## Say hi
 
